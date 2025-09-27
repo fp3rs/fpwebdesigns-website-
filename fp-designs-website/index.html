@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FP Web Design</title>
+    <meta name="description" content="Web development services in New Jersey. Custom websites built from scratch, no templates. Fast delivery, direct communication.">
+    <meta property="og:title" content="FP Web Designs - Web Developer">
+    <meta property="og:description" content="Custom websites that get you customers. No templates, just clean code.">
+    <meta property="og:image" content="images/og-image.jpg">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle - Improved -->
+    <div class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
+        <svg class="sun-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M12 17.5C9.5 17.5 7.5 15.5 7.5 13S9.5 8.5 12 8.5 16.5 10.5 16.5 13 14.5 17.5 12 17.5M12 7C8.7 7 6 9.7 6 13S8.7 19 12 19 18 16.3 18 13 15.3 7 12 7M12 2L14.4 6.4L19 5.7L16.2 9.8L18.6 14L14 12.7L9.4 14L11.8 9.8L9 5.7L13.6 6.4L12 2Z"/>
+        </svg>
+        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17.75,4.09L15.22,6.03L16.13,9.09L13.5,7.28L10.87,9.09L11.78,6.03L9.25,4.09L12.44,4L13.5,1L14.56,4L17.75,4.09M21.25,11L19.61,12.25L20.2,14.23L18.5,13.06L16.8,14.23L17.39,12.25L15.75,11L17.81,10.95L18.5,9L19.19,10.95L21.25,11M18.97,15.95C19.8,15.87 20.69,17.05 20.16,17.8C19.84,18.25 19.5,18.67 19.08,19.07C15.17,23 8.84,23 4.94,19.07C1.03,15.17 1.03,8.83 4.94,4.93C5.34,4.53 5.76,4.17 6.21,3.85C6.96,3.32 8.14,4.21 8.06,5.04C7.79,7.9 8.75,10.87 10.95,13.06C13.14,15.26 16.1,16.22 18.97,15.95M17.33,17.97C14.5,17.81 11.7,16.64 9.53,14.5C7.36,12.31 6.2,9.5 6.04,6.68C3.23,9.82 3.34,14.64 6.35,17.66C9.37,20.67 14.19,20.78 17.33,17.97Z"/>
+        </svg>
+    </div>
+
+    <!-- Professional Navigation -->
+    <nav id="navbar" role="navigation">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <svg width="280" height="45" viewBox="0 0 280 45" xmlns="http://www.w3.org/2000/svg" style="height: 45px; width: auto;">
+                  <defs>
+                    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" style="stop-color:#4da6ff;stop-opacity:1" />
+                      <stop offset="100%" style="stop-color:#0066cc;stop-opacity:1" />
+                    </linearGradient>
+                    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="300%">
+                      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+                      <feOffset dx="0" dy="4" result="offsetblur"/>
+                      <feFlood flood-color="#000000" flood-opacity="0.1"/>
+                      <feComposite in2="offsetblur" operator="in"/>
+                      <feMerge>
+                        <feMergeNode/>
+                        <feMergeNode in="SourceGraphic"/>
+                      </feMerge>
+                    </filter>
+                  </defs>
+                  <g transform="translate(8, 4)" filter="url(#dropShadow)">
+                    <rect x="0" y="0" width="37" height="37" rx="6" fill="url(#blueGrad)"/>
+                    <path d="M 6 0 L 31 0 Q 37 0 37 6 L 37 9 L 0 9 L 0 6 Q 0 0 6 0" fill="#2d3436"/>
+                    <circle cx="7" cy="4.5" r="1.5" fill="#ff5f56"/>
+                    <circle cx="13" cy="4.5" r="1.5" fill="#ffbd2e"/>
+                    <circle cx="19" cy="4.5" r="1.5" fill="#28ca42"/>
+                    <text x="18.5" y="26" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2d3436">FP</text>
+                  </g>
+                  <text x="52" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="bold" fill="#1e3a5f">FP Web Designs</text>
+                </svg>
+            </a>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#process">Process</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#about">About</a>
+                <a href="#contact" class="nav-cta">Get Started</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+                <span class="menu-icon">☰</span>
+                <span class="close-icon" style="display: none;">✕</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Enhanced -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>I Build Websites That Actually Get You Customers</h1>
+                <p class="tagline">Modern, fast, and responsive web solutions for businesses ready to grow. No templates. No WordPress. Just clean, custom code.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-secondary">Start Your Project</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="hero-card-item">
+                        <div class="hero-card-icon">✓</div>
+                        <div>
+                            <div style="font-weight: 600; margin-bottom: 0.25rem; color: white;">Fast Delivery</div>
+                            <div style="opacity: 0.8; font-size: 0.9rem; color: rgba(255,255,255,0.8);">2-3 week turnaround</div>
+                        </div>
+                    </div>
+                    <div class="hero-card-item">
+                        <div class="hero-card-icon">✓</div>
+                        <div>
+                            <div style="font-weight: 600; margin-bottom: 0.25rem; color: white;">Direct Communication</div>
+                            <div style="opacity: 0.8; font-size: 0.9rem; color: rgba(255,255,255,0.8);">Work directly with me</div>
+                        </div>
+                    </div>
+                    <div class="hero-card-item">
+                        <div class="hero-card-icon">✓</div>
+                        <div>
+                            <div style="font-weight: 600; margin-bottom: 0.25rem; color: white;">100% Code</div>
+                            <div style="opacity: 0.8; font-size: 0.9rem; color: rgba(255,255,255,0.8);">No templates, just quality</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item animate-on-scroll">
+                <div class="stat-number">$5K+</div>
+                <div class="stat-label">Value Delivered</div>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Mobile Responsive</div>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <div class="stat-number">&lt;2s</div>
+                <div class="stat-label">Load Time</div>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <div class="stat-number">2-3</div>
+                <div class="stat-label">Week Delivery</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section - Fixed Grid -->
+    <section class="services" id="services">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title">What I Offer</h2>
+            <p class="section-subtitle">Web development services tailored to your business needs</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card large animate-on-scroll">
+                <div class="service-icon">🚀</div>
+                <h3>Complete Web Solutions</h3>
+                <p>From concept to launch, I handle every aspect of your web presence. Custom design, development, and optimization all in one package. Your website will be fast, beautiful, and built to convert visitors into customers.</p>
+            </div>
+            
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">🎨</div>
+                <h3>Custom Design</h3>
+                <p>Unique, modern designs tailored to your brand. No cookie-cutter templates - your site will stand out from the competition.</p>
+            </div>
+            
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">⚡</div>
+                <h3>Lightning Fast</h3>
+                <p>Optimized for speed and performance. Fast loading times mean better user experience and higher Google rankings.</p>
+            </div>
+            
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">📱</div>
+                <h3>Mobile Responsive</h3>
+                <p>Perfect on every device. Your site will look amazing whether viewed on a phone, tablet, or desktop computer.</p>
+            </div>
+            
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">🛠</div>
+                <h3>Maintenance Support</h3>
+                <p>I don't disappear after launch. Ongoing support and updates available for $99/month to keep your site running perfectly.</p>
+            </div>
+            
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">💬</div>
+                <h3>Direct Communication</h3>
+                <p>Work directly with me - no account managers or middlemen. Text me, call me, email me. I actually respond.</p>
+            </div>
+            
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">🔍</div>
+                <h3>SEO Optimized</h3>
+                <p>Built to rank on Google. Your customers will actually find you when they search online.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title">Recent Work</h2>
+            <p class="section-subtitle">Real projects delivering real results for businesses</p>
+        </div>
+        
+        <div class="portfolio-showcase animate-on-scroll">
+            <div class="portfolio-content">
+                <h3>AQE4Less Technology Solutions</h3>
+                <p>Designed and developed a complete website for AQE4Less, a technology solutions company. The project included custom animations, responsive design, and a modern interface that helped establish their professional online presence.</p>
+                
+                <div class="portfolio-meta">
+                    <div class="meta-item">
+                        <div class="meta-label">Value</div>
+                        <div class="meta-value">$5,000</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-label">Load Time</div>
+                        <div class="meta-value">&lt; 2 sec</div>
+                    </div>
+                </div>
+                
+                <div class="tech-stack">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Responsive Design</span>
+                </div>
+                
+                <a href="https://aqe4less.com" target="_blank" class="btn-primary" style="margin-top: 2rem;">View Live Site →</a>
+            </div>
+            
+            <div class="portfolio-image">
+                <iframe src="https://aqe4less.com" title="AQE4Less" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="testimonial">
+        <div class="testimonial-content animate-on-scroll">
+            <p class="quote">"Frank built an incredible website for our technology company. Professional, responsive, and delivered exactly what we needed. The site looks amazing on all devices and our clients love it. Worth every penny of the $5,000 value."</p>
+            <div class="quote-author">AQE4Less</div>
+            <div class="quote-company">Technology Solutions Company</div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title">How I Work</h2>
+            <p class="section-subtitle">Simple, transparent process from start to finish</p>
+        </div>
+        
+        <div class="timeline">
+            <div class="timeline-item animate-on-scroll">
+                <div class="timeline-number">01</div>
+                <h3>Discovery Call</h3>
+                <p>15-minute chat about your project, goals, and timeline. No sales pressure.</p>
+            </div>
+            
+            <div class="timeline-item animate-on-scroll">
+                <div class="timeline-number">02</div>
+                <h3>Proposal & Quote</h3>
+                <p>Clear pricing and timeline. 50% deposit to start, 50% on completion.</p>
+            </div>
+            
+            <div class="timeline-item animate-on-scroll">
+                <div class="timeline-number">03</div>
+                <h3>Design & Build</h3>
+                <p>I create your site with regular updates. You can text or call anytime.</p>
+            </div>
+            
+            <div class="timeline-item animate-on-scroll">
+                <div class="timeline-number">04</div>
+                <h3>Launch & Support</h3>
+                <p>Your site goes live! Optional maintenance available at $99/month to keep it running perfectly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section - UPDATED with additional pages info -->
+    <section class="pricing" id="pricing">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title">Investment Options</h2>
+            <p class="section-subtitle">Transparent pricing for every business size</p>
+        </div>
+        
+        <div class="pricing-cards">
+            <div class="pricing-card animate-on-scroll">
+                <div class="plan-name">Starter</div>
+                <div class="plan-price">$1.5K</div>
+                <div class="plan-description">Perfect for small businesses</div>
+                <ul class="plan-features">
+                    <li>5 Page Website</li>
+                    <li>Looks Great on All Devices</li>
+                    <li>See Who Visits Your Site</li>
+                    <li>Ready in 2 Weeks</li>
+                    <li style="color: var(--primary); font-weight: 600;">Additional Pages: $150 each</li>
+                </ul>
+                <a href="#contact" class="pricing-btn">Get Started</a>
+            </div>
+            
+            <div class="pricing-card animate-on-scroll">
+                <div class="plan-name">Professional</div>
+                <div class="plan-price">$2.5K</div>
+                <div class="plan-description">For growing businesses</div>
+                <ul class="plan-features">
+                    <li>Up to 10 Pages</li>
+                    <li>Looks Great on All Devices</li>
+                    <li>Contact Forms + Animations</li>
+                    <li>I Add Your Content</li>
+                    <li style="color: var(--primary); font-weight: 600;">Additional Pages: $150 each</li>
+                </ul>
+                <a href="#contact" class="pricing-btn">Get Started</a>
+            </div>
+            
+            <div class="pricing-card animate-on-scroll">
+                <div class="plan-name">Custom</div>
+                <div class="plan-price">$4K+</div>
+                <div class="plan-description">Complex projects</div>
+                <ul class="plan-features">
+                    <li>Unlimited Pages</li>
+                    <li>Looks Great on All Devices</li>
+                    <li>Complex Design Projects</li>
+                    <li>We'll Discuss Your Specific Needs</li>
+                    <li>Priority Support (24 Hours)</li>
+                </ul>
+                <a href="#contact" class="pricing-btn">Get Started</a>
+            </div>
+        </div>
+        
+        <div class="pricing-note animate-on-scroll" style="text-align: center; margin-top: 3rem; color: var(--text-light);">
+            <p style="font-size: 1.1rem; margin-bottom: 0.5rem;"><strong>Website Maintenance: $99/month</strong></p>
+            <p style="font-size: 0.95rem; opacity: 0.8;">Keep your site updated, secure, and running smoothly with optional monthly maintenance</p>
+        </div>
+    </section>
+
+    <!-- About Section - No tint on image -->
+    <section class="about" id="about">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">The developer behind your next website</p>
+        </div>
+        
+        <div class="about-container animate-on-scroll">
+            <div class="about-image">
+                <div class="profile-img">
+                    <img src="images/frank.jpg" alt="Frank Palazzo - Web Developer">
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <h3>Hi, I'm Frank</h3>
+                <p>I'm a business student and web developer passionate about creating websites that drive real results for businesses. I use cutting-edge tools and AI technology to build custom websites that deliver professional results for businesses.</p>
+                <p>Based in New Jersey, I work directly with business owners to create professional websites that actually help grow their business. No templates, no shortcuts.</p>
+                <p>When you work with me, you're not getting an agency or middleman - you're getting direct access to the person actually building your site. I believe in clear communication, fair pricing, and delivering exactly what I promise.</p>
+                
+                <div class="about-tags">
+                    <div class="about-tag">
+                        📍 New Jersey Based
+                    </div>
+                    <div class="about-tag">
+                        💻 VS Code + Custom Code
+                    </div>
+                    <div class="about-tag">
+                        🎓 Business Student
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with Form - UPDATED for Netlify -->
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            <h2>Let's Build Your Website</h2>
+            <p class="contact-tagline">Ready to take your business online?</p>
+            
+            <form id="contact-form" data-netlify="true" name="contact" method="POST">
+                <div class="form-group">
+                    <input type="text" name="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" required placeholder="Your Email">
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Your Phone (optional)">
+                </div>
+                <div class="form-group">
+                    <select name="project-type" required>
+                        <option value="">Select Project Type</option>
+                        <option value="starter">Starter ($1.5K)</option>
+                        <option value="professional">Professional ($2.5K)</option>
+                        <option value="custom">Custom ($4K+)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" required placeholder="Tell me about your project..." rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    📧 <a href="mailto:fpwebsitedesigns@gmail.com">fpwebsitedesigns@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    📱 <a href="tel:+19089142631">(908) 914-2631</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <svg width="200" height="40" viewBox="0 0 280 45" xmlns="http://www.w3.org/2000/svg" style="height: 35px; width: auto; margin-bottom: 1rem;">
+              <defs>
+                <linearGradient id="footerBlueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:#4da6ff;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#0066cc;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <g transform="translate(8, 4)">
+                <rect x="0" y="0" width="37" height="37" rx="6" fill="url(#footerBlueGrad)"/>
+                <path d="M 6 0 L 31 0 Q 37 0 37 6 L 37 9 L 0 9 L 0 6 Q 0 0 6 0" fill="#2d3436"/>
+                <circle cx="7" cy="4.5" r="1.5" fill="#ff5f56"/>
+                <circle cx="13" cy="4.5" r="1.5" fill="#ffbd2e"/>
+                <circle cx="19" cy="4.5" r="1.5" fill="#28ca42"/>
+                <text x="18.5" y="26" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2d3436">FP</text>
+              </g>
+              <text x="52" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="bold" fill="white">FP Web Designs</text>
+            </svg>
+            <p style="opacity: 0.7;">© 2025 Frank | Web Developer | New Jersey</p>
+        </div>
+    </footer>
+
+    <!-- Link to your JavaScript file -->
+    <script src="js/script.js"></script>
+</body>
+</html>
